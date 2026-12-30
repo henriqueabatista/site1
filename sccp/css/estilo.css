@@ -1,5 +1,7 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
 
 * {
     margin: 0;
@@ -13,7 +15,10 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* CABEÇALHO */
+
+/* ========================================
+   CABEÇALHO
+======================================== */
 
 header {
     background-color: #050505;
@@ -21,12 +26,19 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 2px solid #d71920;
+    border-bottom: 2px solid #ffffff;
 }
 
-.logo h1 {
-    font-size: 25px;
-    letter-spacing: 2px;
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
 }
 
 nav {
@@ -42,10 +54,13 @@ nav a {
 }
 
 nav a:hover {
-    color: #d71920;
+    color: gray;
 }
 
-/* BANNER */
+
+/* ========================================
+   BANNER PRINCIPAL
+======================================== */
 
 .banner {
     position: relative;
@@ -60,7 +75,7 @@ nav a:hover {
 
 .banner-imagem {
     position: absolute;
-    width:100%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     object-position: center;
@@ -103,31 +118,26 @@ nav a:hover {
     line-height: 1.6;
 }
 
-.banner h2 {
-    font-size: 40px;
-    margin-bottom: 20px;
-}
-
-.banner p {
-    font-size: 18px;
-    margin-bottom: 30px;
-    line-height: 1.6;
-}
+/* BOTÃO */
 
 .botao {
-    background-color: #d71920;
-    color: white;
+    background-color: #ffffff;
+    color: #000000;
     padding: 13px 25px;
     text-decoration: none;
     font-weight: bold;
     border-radius: 5px;
+    transition: 0.3s;
 }
 
 .botao:hover {
-    background-color: #a80e14;
+    background-color: gray;
 }
 
-/* INTRODUÇÃO */
+
+/* ========================================
+   INTRODUÇÃO
+======================================== */
 
 .introducao {
     text-align: center;
@@ -135,7 +145,7 @@ nav a:hover {
 }
 
 .introducao h2 {
-    color: #d71920;
+    color: #ffffff;
     margin-bottom: 20px;
     font-size: 28px;
 }
@@ -147,7 +157,10 @@ nav a:hover {
     color: #ccc;
 }
 
-/* DESTAQUES */
+
+/* ========================================
+   DESTAQUES DA PÁGINA INICIAL
+======================================== */
 
 .destaques {
     padding: 40px 8% 70px;
@@ -172,7 +185,7 @@ nav a:hover {
     flex: 1;
     min-width: 220px;
     max-width: 350px;
-    border-bottom: 3px solid #d71920;
+    border-bottom: 3px solid #ffffff;
 }
 
 .card h3 {
@@ -186,12 +199,214 @@ nav a:hover {
 }
 
 .card a {
-    color: #e52b32;
+    color: #ffffff;
     text-decoration: none;
     font-weight: bold;
 }
 
-/* RODAPÉ */
+
+/* ========================================
+   BANNER DAS PÁGINAS INTERNAS
+======================================== */
+
+.pagina-banner {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.85)
+    ), url("../imagens/estadio.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    text-align: center;
+    padding: 85px 20px;
+    border-bottom: 2px solid #d71920;
+}
+
+.pagina-banner h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.pagina-banner p {
+    color: #ccc;
+    font-size: 17px;
+}
+
+
+/* ========================================
+   CONTEÚDO DAS PÁGINAS
+======================================== */
+
+.conteudo-pagina {
+    padding: 50px 8%;
+}
+
+.titulo-secao {
+    font-size: 27px;
+    margin: 45px 0 25px;
+    padding-left: 15px;
+    border-left: 4px solid #ffffff;
+}
+
+
+/* ========================================
+   CARDS DE TÍTULOS, ÍDOLOS E PARTIDAS
+======================================== */
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.grade-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* ESTRUTURA DOS CARDS */
+
+.card-conquista,
+.card-jogador,
+.card-partida {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    background-color: #202020;
+    border-radius: 8px;
+    overflow: hidden;
+
+    border-bottom: 3px solid #ffffff;
+
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.card-conquista:hover,
+.card-jogador:hover,
+.card-partida:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGENS DOS CARDS */
+
+.card-conquista img,
+.card-jogador img,
+.card-partida img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* INFORMAÇÕES DOS CARDS */
+
+.card-info {
+    flex: 1;
+    padding: 22px;
+    border-bottom: none;
+}
+
+.card-info h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.card-info p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* ANOS E DATAS */
+
+.ano {
+    display: inline-block;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   HISTÓRIA - INTRODUÇÃO
+======================================== */
+
+.historia-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.historia-intro img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.historia-intro h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.historia-intro p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   LINHA DO TEMPO
+======================================== */
+
+.linha-tempo {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.evento-historico {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 25px;
+    align-items: center;
+
+    background-color: #202020;
+    border-radius: 8px;
+    overflow: hidden;
+    border-left: 4px solid #ffffff;
+}
+
+.evento-historico img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.evento-historico div {
+    padding: 20px;
+}
+
+.evento-historico h3 {
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.evento-historico p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   RODAPÉ
+======================================== */
 
 footer {
     background-color: #050505;
@@ -201,7 +416,27 @@ footer {
     line-height: 1.8;
 }
 
-/* RESPONSIVIDADE */
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS
+======================================== */
+
+@media (max-width: 900px) {
+
+    .grade-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .historia-intro {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVIDADE - CELULARES
+======================================== */
 
 @media (max-width: 768px) {
 
@@ -228,183 +463,6 @@ footer {
     .card {
         width: 100%;
     }
-}
-
-
-/* BANNER DAS PÁGINAS INTERNAS */
-
-.pagina-banner {
-    background: linear-gradient(
-        rgba(0, 0, 0, 0.85),
-        rgba(0, 0, 0, 0.85)
-    ), url("../imagens/estadio.jpg");
-
-    background-size: cover;
-    background-position: center;
-
-    text-align: center;
-    padding: 85px 20px;
-    border-bottom: 2px solid #d71920;
-}
-
-.pagina-banner h2 {
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-.pagina-banner p {
-    color: #ccc;
-    font-size: 17px;
-}
-
-/* CONTEÚDO */
-
-.conteudo-pagina {
-    padding: 50px 8%;
-}
-
-.titulo-secao {
-    font-size: 27px;
-    margin: 45px 0 25px;
-    padding-left: 15px;
-    border-left: 4px solid #d71920;
-}
-
-/* CARDS */
-
-.grade-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-}
-
-.card-conquista,
-.card-jogador,
-.card-partida {
-    background-color: #202020;
-    border-radius: 8px;
-    overflow: hidden;
-    transition: 0.3s;
-}
-
-.card-conquista:hover,
-.card-jogador:hover,
-.card-partida:hover {
-    transform: translateY(-5px);
-}
-
-.card-conquista img,
-.card-jogador img,
-.card-partida img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    display: block;
-}
-
-.card-info {
-    padding: 22px;
-    border-bottom: 3px solid #d71920;
-}
-
-.card-info h3 {
-    margin-bottom: 12px;
-    font-size: 20px;
-}
-
-.card-info p {
-    color: #ccc;
-    line-height: 1.6;
-}
-
-.ano {
-    display: inline-block;
-    color: #e52b32;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-/* HISTÓRIA - INTRODUÇÃO */
-
-.historia-intro {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    align-items: center;
-    margin-bottom: 60px;
-}
-
-.historia-intro img {
-    width: 100%;
-    height: 320px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.historia-intro h2 {
-    color: #d71920;
-    margin-bottom: 20px;
-    font-size: 28px;
-}
-
-.historia-intro p {
-    color: #ccc;
-    line-height: 1.8;
-    margin-bottom: 15px;
-}
-
-/* LINHA DO TEMPO */
-
-.linha-tempo {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-}
-
-.evento-historico {
-    display: grid;
-    grid-template-columns: 280px 1fr;
-    gap: 25px;
-    align-items: center;
-
-    background-color: #202020;
-    border-radius: 8px;
-    overflow: hidden;
-    border-left: 4px solid #d71920;
-}
-
-.evento-historico img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-}
-
-.evento-historico div {
-    padding: 20px;
-}
-
-.evento-historico h3 {
-    margin-bottom: 12px;
-    font-size: 21px;
-}
-
-.evento-historico p {
-    color: #ccc;
-    line-height: 1.7;
-}
-
-/* RESPONSIVIDADE DAS NOVAS PÁGINAS */
-
-@media (max-width: 900px) {
-
-    .grade-cards {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .historia-intro {
-        grid-template-columns: 1fr;
-    }
 
 }
 
@@ -430,16 +488,8 @@ footer {
         padding: 30px 5%;
     }
 
-}
+    .pagina-banner {
+        padding: 60px 15px;
+    }
 
-.logo img {
-    width: 65px;
-    height: 65px;
-    object-fit: contain;
-    display: block;
-}
-
-.logo a {
-    display: flex;
-    align-items: center;
 }
